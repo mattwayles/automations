@@ -1,5 +1,5 @@
 # Nuvio watchlist backup — profile 1: Datt
-# Last synced: 2026-11-24T01:41:38Z
+# Last synced: 2026-12-01T04:44:45Z
 # content_id	content_type	name
 tt31938062	series	The Pitt
 tt8772296	series	Euphoria
@@ -257,3 +257,5 @@ tt0120686	movie	Stepmom
 tt27165187	movie	The End of Oak Street
 tt36501922	series	Holly Jolly Homicides
 tt6237114	series	Thanksgiving
+tt0457939	movie	The Holiday
+tt6463374	series	Homicide for the Holidays
