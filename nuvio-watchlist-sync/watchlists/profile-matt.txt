@@ -1,5 +1,5 @@
 # Nuvio watchlist backup — profile 3: Matt
-# Last synced: 2026-12-01T04:44:46Z
+# Last synced: 2026-12-08T03:34:25Z
 # content_id	content_type	name
 tt0368530	series	One Tree Hill
 tt1837576	series	Scandal
@@ -60,3 +60,15 @@ tt32267726	series	The Girlfriend
 tt41082351	series	Should I Marry a Murderer?
 tt36501922	series	Holly Jolly Homicides
 tt1448754	movie	Thanksgiving
+tt36413910	movie	The Mosquito Bowl
+tt43662087	movie	Holiday Touchdown: A Bears Love Story
+tt39380754	movie	A Grand Biltmore Christmas
+tt39126701	movie	Holiday Ever After: A Disney World Wish Come True
+tt38515310	movie	A Dog's Perfect Christmas
+tt21906238	series	Rivals
+tt6605352	movie	Christmas in the Air
+tt1242447	movie	Nativity!
+tt16995302	movie	The Man with the Bag
+tt31710249	series	Stick
+tt23649128	series	The Studio
+tt6773088	series	Brothers
