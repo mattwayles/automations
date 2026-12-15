@@ -1,5 +1,5 @@
 # Nuvio watchlist backup — profile 1: Datt
-# Last synced: 2026-12-08T03:34:24Z
+# Last synced: 2026-12-15T11:29:53Z
 # content_id	content_type	name
 tt31938062	series	The Pitt
 tt8772296	series	Euphoria
@@ -261,7 +261,10 @@ tt0457939	movie	The Holiday
 tt6463374	series	Homicide for the Holidays
 tt36415529	movie	Behemoth!
 tt43662087	movie	Holiday Touchdown: A Bears Love Story
-tt16995302	movie	The Man with the Bag
 tt1242447	movie	Nativity!
 tt34382912	movie	The Gallerist
 tt4916630	movie	Just Mercy
+tt0096061	movie	Scrooged
+tt39219780	series	Crime in Progress
+tt14849194	movie	The Holdovers
+tmdb:332810	series	Fatal First Dates
